@@ -9,7 +9,7 @@ Most of my freelance clients come to me when they need a **reliable developer** 
 ## 🔧 What I Help Clients Build
 
 ### **Backend & API Development**
-- FastAPI, Django, DRF  
+- Java, Python, FastAPI, Spring
 - Authentication systems (JWT, OAuth2, SSO)  
 - High-performance REST APIs  
 - Microservices, async processing  
